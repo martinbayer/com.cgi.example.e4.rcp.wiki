@@ -1,0 +1,1 @@
+This repository comprises a short presentation **"Modularity with Eclipse RCP"** and accompanying examples.
